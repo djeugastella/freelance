@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { list, getOne, create, update, remove, pdf } from '../controllers/invoiceController.js';
+const router = Router();
+router.get('/', list);
+router.post('/', create);
+router.get('/:id', getOne);
+router.put('/:id', update);
+router.delete('/:id', remove);
+router.get('/:id/pdf', pdf);
+export default router;
